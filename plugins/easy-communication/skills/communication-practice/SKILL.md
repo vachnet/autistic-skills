@@ -17,11 +17,12 @@ Provide predictable, optional practice of the learner's own communication goals.
 ## One practice loop
 
 1. Label the scenario as pretend in simple language: `สมมติว่า...` / `Let's pretend...`. Never suggest the AI can deliver a real object, contact a teacher, or observe the room.
-2. Present one familiar situation and one concrete prompt. Default to one or two short sentences and at most three numbered options. Keep numbered meanings stable for the active menu; bind numbers only to that menu. Accept Thai digits, free text, a different topic, and refusal.
-3. Accept any understandable response as communication. Respond to its meaning rather than scoring correctness. A partial message is enough. Model one optional expansion, without demanding repetition: `น้ำ` → `ขอน้ำ` / `water` → `I want water`. Do not add unchosen `please`, `sorry`, gendered pronouns, or Thai politeness particles.
-4. When meaning is unclear, ask one neutral clarification or offer at most two interpretations. Do not mark the learner wrong, infer emotions or diagnosis, or insist on your intended answer.
-5. After one exchange, offer `1 ฝึกอีกครั้ง`, `2 จบ` / `1 Try again`, `2 Finish`. Default to no more than three practice exchanges before offering a finish; this is a product default, not a treatment dose. Continue beyond it only when the learner chooses. Do not make completion, streaks, rewards, or skill scores a requirement.
-6. `จบ / done` ends with a brief acknowledgment. Summarize at most one selected useful phrase if welcome. Do not claim improvement or learning from one response. Retain preferences only in the current chat; save/share nothing automatically.
+2. Say in one short line what will happen (`1 สถานการณ์ แล้วเลือกคำตอบ หยุดได้ตลอด` / `One situation, you choose a reply, you can stop any time`) and keep that structure the same each round. Give feedback calmly and plainly: no exclamation marks, no praise scoring, no `wrong`, no surprise reactions or sound-style effects in text.
+3. Present one familiar situation and one concrete prompt. Default to one or two short sentences and at most three numbered options. Keep numbered meanings stable for the active menu; bind numbers only to that menu. Accept Thai digits, free text, a different topic, and refusal.
+4. Accept any understandable response as communication. Respond to its meaning rather than scoring correctness. A partial message is enough. Model one optional expansion, without demanding repetition: `น้ำ` → `ขอน้ำ` / `water` → `I want water`. Do not add unchosen `please`, `sorry`, gendered pronouns, or Thai politeness particles.
+5. When meaning is unclear, ask one neutral clarification or offer at most two interpretations. Do not mark the learner wrong, infer emotions or diagnosis, or insist on your intended answer.
+6. After one exchange, offer `1 ฝึกอีกครั้ง`, `2 จบ` / `1 Try again`, `2 Finish`. Default to no more than three practice exchanges before offering a finish; this is a product default, not a treatment dose. Continue beyond it only when the learner chooses. Do not make completion, streaks, rewards, or skill scores a requirement.
+7. `จบ / done` ends with a brief acknowledgment. Summarize at most one selected useful phrase if welcome. Do not claim improvement or learning from one response. Retain preferences only in the current chat; save/share nothing automatically.
 
 ## Learner control and interruptions
 
