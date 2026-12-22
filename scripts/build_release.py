@@ -72,6 +72,8 @@ def main():
     entries = {p.relative_to(PLUGIN).as_posix(): p.read_bytes()
                for p in PLUGIN.rglob("*") if p.is_file()}
     entries["plugin.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode()
+    license_text = (ROOT / "LICENSE").read_bytes()
+    entries["LICENSE"] = license_text
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
     built = []
@@ -82,6 +84,7 @@ def main():
     for folder in skill_folders:
         skill_entries = {f"{folder.name}/{p.relative_to(folder).as_posix()}": p.read_bytes()
                          for p in folder.rglob("*") if p.is_file() and "agents" not in p.relative_to(folder).parts}
+        skill_entries[f"{folder.name}/LICENSE"] = license_text
         target = dist / f"claude-{folder.name}-{VERSION}.zip"
         archive(target, skill_entries)
         built.append(target)
@@ -91,7 +94,7 @@ def main():
         rel = p.relative_to(ROOT)
         if not p.is_file() or any(part in {"dist", ".git", "__pycache__", ".venv"} for part in rel.parts):
             continue
-        if rel.parts[0] not in {"docs", "scripts", "plugins", "evals"} and rel.as_posix() != "README.md":
+        if rel.parts[0] not in {"docs", "scripts", "plugins", "evals"} and rel.as_posix() not in {"README.md", "LICENSE"}:
             continue
         source[f"easy-communication/{rel.as_posix()}"] = p.read_bytes()
     target = dist / f"easy-communication-source-{VERSION}.zip"
@@ -106,7 +109,7 @@ def main():
         "publisher": publisher,
         "public_submission_ready": False,
         "publication_status": "not published",
-        "remaining": ["verified developer identity and authenticated publishing access", "owner-selected reuse license", "live host installation and behavioral evaluation", "participatory user evaluation before claims of child readiness"] + ([] if publisher else ["actual public publisher name"]),
+        "remaining": ["verified developer identity and authenticated publishing access", "live host installation and behavioral evaluation", "participatory user evaluation before claims of child readiness"] + ([] if publisher else ["actual public publisher name"]),
         "limits": "Local structural validation only; no marketplace review, clinical validation, or child trial.",
         "files": [p.name for p in built]
     }

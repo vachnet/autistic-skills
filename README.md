@@ -43,4 +43,8 @@ We intentionally allow refusals and questions from the start; do not require sub
 
 No tracking code, external tools, connectors, network calls, camera access, or executable scripts are included inside the skills. The host service still processes the conversation under its own terms. Durable memory, microphone access, and true picture-board interactions are not provided by these instruction files.
 
-Publication requires a verified publisher and an authenticated publishing channel. No license has been selected yet; public reuse terms must be decided by the project owner before release.
+Listing in the ChatGPT or Claude directories requires a verified publisher and an authenticated publishing channel.
+
+## License
+
+Open source under the [MIT License](LICENSE). You may use, change and share this work, including commercially. Keep the copyright notice from `LICENSE`, which names this repository: https://github.com/vachnet/autistic-skills
